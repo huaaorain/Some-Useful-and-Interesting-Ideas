@@ -2,15 +2,15 @@
 
 <h1 align="center">素印 · Suyin</h1>
 
-<p align="center">Add a purpose or attribution watermark to an image, preview it locally and export a PNG.</p>
+<p align="center">Add a single purpose label to a signature sample or cover a shared image with a repeating watermark.</p>
 
 ![Version](https://img.shields.io/badge/version-0.1.0-276155) ![Platform](https://img.shields.io/badge/platform-Browser%20%7C%20Windows%20x64-394857)
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a></p>
 
 [Download](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/tag/suyin-v0.1.0) · [Features](#features) · [Preview](#preview) · [Quick start](#quick-start) · [Versions](#all-releases) · [Feedback](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/issues)
 
-[Useful Tools](../README.en.md) · [Collection home](../../README.en.md)
+[Useful Tools](../README.en.md) · [Collection home](../../README.en.md) · [Source on GitHub](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/tree/main/Useful%20Tools/suyin)
 
 > [!TIP]
 > Use Suyin to mark what a copy of a signature or image is intended for before sharing it.
@@ -32,16 +32,18 @@ How can you mark an image “Preview only” while keeping the original file and
 
 | Control | Result |
 | --- | --- |
-| Layout | Switch between one line and a repeating watermark and see the canvas update. |
-| Style | Set the text color, size, opacity, rotation and position. |
+| Import | Drag in a picture or choose a file, then check its thumbnail, name and pixel dimensions. |
+| Layout | Position one line of text or tile the same message across the image. |
+| Styling and reset | Adjust size, color, opacity and rotation before downloading. Reset restores the default text and settings together. |
+| Export | The preview scales to fit the window. The exported PNG keeps the source dimensions and leaves the original file available. |
 
 <a id="preview"></a>
 
 ## 🖼️ Editor preview
 
-![Tiled text over a sample image](media/editor.png)
+<p align="center"><a href="media/editor.png"><img src="media/editor.png" width="800" alt="The browser editor previews a tiled watermark with the controls on the left and the result on the right."></a><br><em>The browser editor previews a tiled watermark with the controls on the left and the result on the right.</em></p>
 
-_The right-hand canvas previews the repeated watermark on an 800 × 480 sample._
+<p align="center"><a href="media/tiled-export.png"><img src="media/tiled-export.png" width="800" alt="The actual 800 × 480 PNG exported by the browser edition, with diagonal watermark text baked into the image."></a><br><em>The actual 800 × 480 PNG exported by the browser edition, with diagonal watermark text baked into the image.</em></p>
 
 <a id="quick-start"></a>
 

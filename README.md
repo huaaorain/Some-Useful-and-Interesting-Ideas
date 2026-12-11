@@ -2,9 +2,9 @@
 
 <p align="center">按用途浏览 huaaorain 制作的技能、桌面与浏览器工具，以及游戏 Mod。</p>
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a></p>
 
-[Useful Skills](#skills) · [Useful Tools](#tools) · [Interesting Things](#things)
+<p align="center"><a href="#skills">Useful Skills</a> · <a href="#tools">Useful Tools</a> · <a href="#things">Interesting Things</a></p>
 
 <a id="skills"></a>
 
@@ -12,23 +12,25 @@
 
 ### 📦 A Skill: Github Project Release
 
-为准备在 GitHub 上发布软件的人整理源码、分发包和版本说明。
+把一个本地项目发到 GitHub 时，这个 Codex skill 会整理源码、构建产物、项目首页和版本说明。
 
-- ✅ 按版本生成附件清单和 SHA-256 校验值，读者可以核对下载文件。
+- ✅ 从第一次发版开始，源码进 Git，安装包挂在对应版本下；简中、繁中和英文读者都能从首页找到下载。
+- ✅ 每个附件都列出用途、大小和 SHA-256；上传中断时可回到草稿补齐缺件。
 
-<p><img src="docs/previews/a-skill-github-project-release.svg" width="720" alt="流程图 · 按版本生成附件清单和 SHA-256 校验值，读者可以核对下载文件。"><br><em>流程图 · 从同一个提交生成分发包和清单，再把它们附到版本标签。</em></p>
+<p align="center"><a href="docs/previews/release-flow.svg"><img src="docs/previews/release-flow.svg" width="800" alt="原仓库的发布流程图。从左到右可以看到构建、文档、预检、草稿和版本目录五个阶段。"></a><br><em>原仓库的发布流程图。从左到右可以看到构建、文档、预检、草稿和版本目录五个阶段。</em></p>
 
-[a-skill-github-project-release.zip](https://github.com/huaaorain/a-skill-github-project-release/releases/download/v0.2.1/a-skill-github-project-release.zip) · [安装与版本](Useful%20Skills/a-skill-github-project-release/README.md) · [Useful Skills](Useful%20Skills/README.md)
+[GitHub 仓库](https://github.com/huaaorain/a-skill-github-project-release) · [a-skill-github-project-release.zip](https://github.com/huaaorain/a-skill-github-project-release/releases/download/v0.2.1/a-skill-github-project-release.zip) · [安装与版本](Useful%20Skills/a-skill-github-project-release/README.md) · [Useful Skills](Useful%20Skills/README.md)
 
 ### 📝 A Skill: Report Writer
 
-为起草中文管理报告的人梳理材料、指标和责任分工。
+把会议纪要、业务台账和进展说明整理成面向管理层的中文报告，可用于起草、重构和审校。
 
-- ✅ 把专项任务对应到交付物、责任人和验收节点，标出缺少依据的数字。
+- ✅ 按用途选择战略规划或建设方案、年度总结、工作要点、决策报告四类结构。
+- ✅ 把已核实成果和待补证据分开，写明下一项交付物由谁负责、何时验收。
 
-<p><img src="docs/previews/a-skill-report-writer.svg" width="720" alt="流程图 · 把专项任务对应到交付物、责任人和验收节点，标出缺少依据的数字。"><br><em>流程图 · 按材料、核实、起草的顺序，把管理问题写成决策报告。</em></p>
+<p align="center"><a href="docs/previews/report-writing-example.png"><img src="docs/previews/report-writing-example.png" width="800" alt="虚构简报节选：5 个试点只有 3 个已验收，其余 2 个由负责人在下次评审前补交记录。"></a><br><em>虚构简报节选：5 个试点只有 3 个已验收，其余 2 个由负责人在下次评审前补交记录。</em></p>
 
-[原仓库授权用户可下载](https://github.com/huaaorain/a-skill-report-writer/releases/download/v0.2.0/Report-Writer-skill-v0.2.0.zip) · [安装与版本](Useful%20Skills/a-skill-report-writer/README.md) · [Useful Skills](Useful%20Skills/README.md)
+[GitHub 私有仓库](https://github.com/huaaorain/a-skill-report-writer) · [原仓库授权用户可下载](https://github.com/huaaorain/a-skill-report-writer/releases/download/v0.2.0/Report-Writer-skill-v0.2.0.zip) · [安装与版本](Useful%20Skills/a-skill-report-writer/README.md) · [Useful Skills](Useful%20Skills/README.md)
 
 <a id="tools"></a>
 
@@ -36,33 +38,36 @@
 
 ### 📚 Local GitHub Library
 
-在 Windows 上发现 GitHub 项目，并在本机保存收藏与研究笔记。
+在 Windows 上按主题发现 GitHub 仓库，比较 Star 增长，并把值得继续研究的项目收进自己的本地资料库。
 
-- ✅ 按主题查找仓库，保存感兴趣的项目并记录选用理由。
+- ✅ 主题搜索可纠正轻微的英文拼写错误。为同一主题保存相隔至少 7 天的快照，就能比较这段时间的 Star 增量。
+- ✅ 收藏夹保存项目和选用理由；Markdown 笔记可插图，并可用密码加密正文和图片。
 
-<p><img src="docs/previews/local-github-library.svg" width="720" alt="流程图 · 按主题查找仓库，保存感兴趣的项目并记录选用理由。"><br><em>流程图 · 从主题检索进入结果列表，再把选中的仓库加入本地收藏。</em></p>
+<p align="center"><a href="docs/previews/main-workflow.png"><img src="docs/previews/main-workflow.png" width="800" alt="原版主界面把主题查询、仓库列表和所选项目的说明放在同一屏。"></a><br><em>原版主界面把主题查询、仓库列表和所选项目的说明放在同一屏。</em></p>
 
-[LocalGithubLibrary-0.4.1-win-x64.zip](https://github.com/huaaorain/local-github-library/releases/download/v0.4.1/LocalGithubLibrary-0.4.1-win-x64.zip) · [安装与版本](Useful%20Tools/local-github-library/README.md) · [Useful Tools](Useful%20Tools/README.md)
+[GitHub 仓库](https://github.com/huaaorain/local-github-library) · [LocalGithubLibrary-0.4.1-win-x64.zip](https://github.com/huaaorain/local-github-library/releases/download/v0.4.1/LocalGithubLibrary-0.4.1-win-x64.zip) · [安装与版本](Useful%20Tools/local-github-library/README.md) · [Useful Tools](Useful%20Tools/README.md)
 
 ### 📖 Vitrite
 
-在 Windows 桌面上阅读 TXT，调整阅读窗口的透明度。
+在 Windows 桌面上用快捷键调淡或置顶当前窗口，也可以打开内置 TXT 阅读器和本地书架。
 
-- ✅ 打开本地文本，调整字号和透明度，在书架中管理读物。
+- ✅ 阅读器随窗口宽度自动换行，显示字数和进度，可识别 UTF-8、UTF-16 和常见的旧编码文本。
+- ✅ 将一批 TXT 拖入书架，按作者或收藏状态筛选；换电脑时可把程序、书籍和书架配置一起导出为 ZIP。
 
-<p><img src="docs/previews/Vitrite.svg" width="720" alt="流程图 · 打开本地文本，调整字号和透明度，在书架中管理读物。"><br><em>流程图 · 从本地 TXT 打开阅读窗口，再调整文字显示效果。</em></p>
+<p align="center"><a href="docs/previews/vitrite-reader.png"><img src="docs/previews/vitrite-reader.png" width="800" alt="用 Windows x64 发行版 v0.3.1 打开的虚构短文《雨后书店》。工具栏可调字号、底色和透明度，正文随窗口换行。"></a><br><em>用 Windows x64 发行版 v0.3.1 打开的虚构短文《雨后书店》。工具栏可调字号、底色和透明度，正文随窗口换行。</em></p>
 
-[Vitrite-0.3.1-x64.exe](https://github.com/huaaorain/Vitrite/releases/download/v0.3.1/Vitrite-0.3.1-x64.exe) · [安装与版本](Useful%20Tools/Vitrite/README.md) · [Useful Tools](Useful%20Tools/README.md)
+[GitHub 仓库](https://github.com/huaaorain/Vitrite) · [Vitrite-0.3.1-x64.exe](https://github.com/huaaorain/Vitrite/releases/download/v0.3.1/Vitrite-0.3.1-x64.exe) · [安装与版本](Useful%20Tools/Vitrite/README.md) · [Useful Tools](Useful%20Tools/README.md)
 
 ### 🖋️ 素印
 
-为签名或图片添加用途说明，在本机预览并导出 PNG。
+在交出签名样张或图片副本之前，给它加上一行用途说明，或让水印铺满整张图片。
 
-- ✅ 可选单条或平铺文字，导出的 PNG 保留原图像素尺寸。
+- ✅ 拖入图片后可调文字、颜色、字号、透明度、角度和横纵位置，每次调整都能直接在预览中看到。
+- ✅ 浏览器版解压即可离线使用，Windows x64 版提供便携程序；两者都在本机导出原尺寸 PNG。
 
-<p><img src="Useful%20Tools/suyin/media/editor.png" width="720" alt="编辑器中，800 × 480 的样张已叠加平铺水印。"><br><em>编辑器中，800 × 480 的样张已叠加平铺水印。</em></p>
+<p align="center"><a href="Useful%20Tools/suyin/media/editor.png"><img src="Useful%20Tools/suyin/media/editor.png" width="800" alt="在素印浏览器版中预览平铺水印；左侧调整样式，右侧查看效果。"></a><br><em>在素印浏览器版中预览平铺水印；左侧调整样式，右侧查看效果。</em></p>
 
-[浏览器 ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-browser.zip) · [Windows x64 ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-windows-x64.zip) · [安装与版本](Useful%20Tools/suyin/README.md) · [Useful Tools](Useful%20Tools/README.md)
+[GitHub 源码目录](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/tree/main/Useful%20Tools/suyin) · [浏览器 ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-browser.zip) · [Windows x64 ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-windows-x64.zip) · [安装与版本](Useful%20Tools/suyin/README.md) · [Useful Tools](Useful%20Tools/README.md)
 
 <a id="things"></a>
 
@@ -70,13 +75,14 @@
 
 ### 🧟 Lobotomy Abnormality Mods
 
-为 Windows 版《脑叶公司》添加同人异想体。可从 T-01-505「我们来了」开始。
+《脑叶公司》Mod 合集收录两类玩法：用异想体选择器改变抽取结果，或把 WAW 级异想体 T-01-505「我们来了」加入设施。
 
-- ✅ T-01-505 附带僵尸动画、图鉴、多语言文本和专属 E.G.O 装备。
+- ✅ T-01-505 在普通、路障、铁桶和橄榄球僵尸等形态间切换。本能工作能提高计数；计数归零后，迷雾可能感染员工并触发出逃。
+- ✅ 另行发布的异想体选择器可检索原生和 Mod 候选、预览档案，也可指定一间收容室更换住户。
 
-<p><img src="docs/previews/lobotomy-abnormality-mods.svg" width="720" alt="流程图 · T-01-505 附带僵尸动画、图鉴、多语言文本和专属 E.G.O 装备。"><br><em>流程图 · 将 PVZZombie 放入 BaseMods 后，游戏可加载 T-01-505 和 E.G.O 资源。</em></p>
+<p align="center"><a href="docs/previews/t-01-505-forms.png"><img src="docs/previews/t-01-505-forms.png" width="800" alt="原仓库的游戏形态对照：从左到右是普通、路障、铁桶和橄榄球僵尸。"></a><br><em>原仓库的游戏形态对照：从左到右是普通、路障、铁桶和橄榄球僵尸。</em></p>
 
-[PVZZombie-0.1.0.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/T-01-505-v0.1.0/PVZZombie-0.1.0.zip) · [安装与版本](Interesting%20Things/lobotomy-abnormality-mods/README.md) · [Interesting Things](Interesting%20Things/README.md)
+[GitHub 仓库](https://github.com/huaaorain/lobotomy-abnormality-mods) · [PVZZombie-0.1.0.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/T-01-505-v0.1.0/PVZZombie-0.1.0.zip) · [安装与版本](Interesting%20Things/lobotomy-abnormality-mods/README.md) · [Interesting Things](Interesting%20Things/README.md)
 
 ## 📄 许可
 

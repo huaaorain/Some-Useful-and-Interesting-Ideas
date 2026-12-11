@@ -1,12 +1,18 @@
 # 📖 Vitrite
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a></p>
 
-[Useful Tools](../README.en.md) · [Collection home](../../README.en.md)
+[Useful Tools](../README.en.md) · [Collection home](../../README.en.md) · [GitHub repository](https://github.com/huaaorain/Vitrite)
 
-Read a TXT file in a Windows desktop window with adjustable opacity.
+Adjust the foreground window’s opacity or keep it on top with a Windows shortcut. Vitrite also includes a TXT reader and a portable bookshelf.
 
-<p><img src="../../docs/previews/Vitrite.svg" width="720" alt="Workflow diagram · Open a local text, adjust its font size and opacity, and manage titles on the bookshelf."><br><em>Workflow diagram · A TXT file opens in a reading window with adjustable type and opacity.</em></p>
+<p align="center"><a href="../../docs/previews/vitrite-reader.png"><img src="../../docs/previews/vitrite-reader.png" width="800" alt="The Windows x64 v0.3.1 reader showing a fictional short story. The toolbar controls font size, background and opacity above the wrapped text."></a><br><em>The Windows x64 v0.3.1 reader showing a fictional short story. The toolbar controls font size, background and opacity above the wrapped text.</em></p>
+
+## Key features
+
+- **Desktop shortcuts** Ctrl + Shift + 1 through 9 sets the active window to 10–90% opacity. Use 0 to restore opacity, or Ctrl + Shift + Plus to toggle always-on-top.
+- **Reading** Open a file with Ctrl + O, change the font size or narrow the window to reflow the paragraphs. Legacy files without a byte-order mark use the system encoding.
+- **Bookshelf** Ctrl + B opens the library. Edit authors, star favorites, sort titles by pinyin or change the library folder. Unpack a portable library on another PC to keep reading.
 
 ## Getting started
 

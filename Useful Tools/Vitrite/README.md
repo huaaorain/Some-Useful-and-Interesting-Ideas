@@ -1,12 +1,18 @@
 # 📖 Vitrite
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a></p>
 
-[Useful Tools](../README.md) · [合集首页](../../README.md)
+[Useful Tools](../README.md) · [合集首页](../../README.md) · [GitHub 仓库](https://github.com/huaaorain/Vitrite)
 
-在 Windows 桌面上阅读 TXT，调整阅读窗口的透明度。
+在 Windows 桌面上用快捷键调淡或置顶当前窗口，也可以打开内置 TXT 阅读器和本地书架。
 
-<p><img src="../../docs/previews/Vitrite.svg" width="720" alt="流程图 · 打开本地文本，调整字号和透明度，在书架中管理读物。"><br><em>流程图 · 从本地 TXT 打开阅读窗口，再调整文字显示效果。</em></p>
+<p align="center"><a href="../../docs/previews/vitrite-reader.png"><img src="../../docs/previews/vitrite-reader.png" width="800" alt="用 Windows x64 发行版 v0.3.1 打开的虚构短文《雨后书店》。工具栏可调字号、底色和透明度，正文随窗口换行。"></a><br><em>用 Windows x64 发行版 v0.3.1 打开的虚构短文《雨后书店》。工具栏可调字号、底色和透明度，正文随窗口换行。</em></p>
+
+## 主要特点
+
+- **桌面快捷键**　Ctrl + Shift + 1 至 9 将当前窗口调至 10% 至 90% 不透明度，0 恢复不透明。Ctrl + Shift + 加号切换置顶。
+- **阅读**　用 Ctrl + O 打开文件，调整字号，拖窄窗口即可看到段落重新折行。无 BOM 的旧文本按系统编码读取。
+- **管理书架**　Ctrl + B 打开书架，可修改作者、点星收藏、按书名拼音排序或切换书库目录。便携包解压后可在另一台电脑接着读。
 
 ## 开始使用
 

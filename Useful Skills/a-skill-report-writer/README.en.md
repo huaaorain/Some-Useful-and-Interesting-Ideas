@@ -1,12 +1,20 @@
 # 📝 A Skill: Report Writer
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a></p>
 
-[Useful Skills](../README.en.md) · [Collection home](../../README.en.md)
+[Useful Skills](../README.en.md) · [Collection home](../../README.en.md) · [Private GitHub repository](https://github.com/huaaorain/a-skill-report-writer)
 
-Turn source materials into a Chinese management report with explicit measures and responsibilities.
+Turn meeting notes, operating records and progress updates into a Chinese management report, or use the skill to restructure and review an existing draft.
 
-<p><img src="../../docs/previews/a-skill-report-writer.svg" width="720" alt="Workflow diagram · Map each task to its deliverable, owner and acceptance date, and flag figures that lack a source."><br><em>Workflow diagram · Source notes pass through evidence review before they become a decision report.</em></p>
+<p align="center"><a href="../../docs/previews/report-writing-example.png"><img src="../../docs/previews/report-writing-example.png" width="800" alt="Fictional brief excerpt. Three of five pilot sites have passed acceptance. The pilot lead owes the two outstanding records before the next review."></a><br><em>Fictional brief excerpt. Three of five pilot sites have passed acceptance. The pilot lead owes the two outstanding records before the next review.</em></p>
+
+## Key features
+
+- **Evidence review** Separate confirmed facts, unverified claims and missing information. Check the period, unit, baseline and definition behind each figure.
+- **Drafting and revision** Trace the gap back to the current baseline and its causes. State the decision and define intermediate and final targets.
+- **Final review** Match each task to an output, owner, deadline and acceptance criterion. Flag repeated material and unsupported conclusions.
+
+> Example prompt: “Using these anonymized minutes, list the accepted sites and missing records, then draft a one-page brief for the pilot lead.”
 
 ## Getting started
 

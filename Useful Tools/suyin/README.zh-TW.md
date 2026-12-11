@@ -2,15 +2,15 @@
 
 <h1 align="center">素印 · Suyin</h1>
 
-<p align="center">為簽名或圖片添加用途說明，在本機預覽并匯出 PNG。</p>
+<p align="center">交付簽名樣張或圖片副本前，可加上一行用途說明，或讓浮水印鋪滿整張圖片。</p>
 
 ![Version](https://img.shields.io/badge/version-0.1.0-276155) ![Platform](https://img.shields.io/badge/platform-Browser%20%7C%20Windows%20x64-394857)
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a></p>
 
 [下載](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/tag/suyin-v0.1.0) · [功能](#features) · [預覽](#preview) · [快速開始](#quick-start) · [版本](#all-releases) · [反饋](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/issues)
 
-[Useful Tools](../README.zh-TW.md) · [合集首頁](../../README.zh-TW.md)
+[Useful Tools](../README.zh-TW.md) · [合集首頁](../../README.zh-TW.md) · [GitHub 原始碼目錄](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/tree/main/Useful%20Tools/suyin)
 
 > [!TIP]
 > 適合需要在發送簽名或圖片前，給副本標注用途的人。
@@ -23,25 +23,27 @@
 
 ## ✅ 匯出效果
 
-- ✅ 可選單條或平鋪文字，匯出的 PNG 保留原影像素尺寸。
-- ✅ 瀏覽器版直接從磁碟打開，編輯和匯出都在本機完成。
+- ✅ 可選單條或平鋪文字，匯出的 PNG 保留原圖像素尺寸。
+- ✅ 瀏覽器版直接從磁碟開啟，編輯和匯出都在本機完成。
 
 <a id="features"></a>
 
 ## ✨ 主要功能
 
-| 設置 | 效果 |
+| 操作 | 效果 |
 | --- | --- |
-| 排&#8239;布 | 選擇單條或平鋪文字，預覽跟隨更新。 |
-| 樣&#8239;式 | 設置文字顏色、字號、透明度、傾斜角度和位置。 |
+| 匯&#8239;入 | 拖入圖片或點選檔案，核對縮圖、檔名與像素尺寸。 |
+| 排&#8239;列 | 選擇單行文字並調整位置，或選擇平鋪，讓用途說明重複覆蓋畫面。 |
+| 樣&#8239;式&#8239;與&#8239;重&#8239;設 | 調整字級、顏色、透明度和傾斜角度，確認預覽後下載。重設按鈕可一次還原預設文字與樣式。 |
+| 匯&#8239;出 | 預覽會隨視窗縮放，匯出時依原圖像素尺寸產生 PNG，原始檔案可保留。 |
 
 <a id="preview"></a>
 
 ## 🖼️ 界面預覽
 
-![樣張上的平鋪文字浮水印](media/editor.png)
+<p align="center"><a href="media/editor.png"><img src="media/editor.png" width="800" alt="在素印瀏覽器版預覽平鋪浮水印，左側調整樣式，右側查看效果。"></a><br><em>在素印瀏覽器版預覽平鋪浮水印，左側調整樣式，右側查看效果。</em></p>
 
-_在 800 × 480 的樣張上設置平鋪文字，右側畫布顯示匯出效果。_
+<p align="center"><a href="media/tiled-export.png"><img src="media/tiled-export.png" width="800" alt="由瀏覽器版實際匯出的 800 × 480 PNG，斜向浮水印已寫入圖片。"></a><br><em>由瀏覽器版實際匯出的 800 × 480 PNG，斜向浮水印已寫入圖片。</em></p>
 
 <a id="quick-start"></a>
 
@@ -51,7 +53,7 @@ _在 800 × 480 的樣張上設置平鋪文字，右側畫布顯示匯出效果�
 
 | 下載 | 適用環境 |
 | --- | --- |
-| [Suyin-0.1.0-browser.zip](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-browser.zip) | 現代瀏覽器，解壓縮后打開 index.html。 |
+| [Suyin-0.1.0-browser.zip](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-browser.zip) | 現代瀏覽器，解壓縮后開啟 index.html。 |
 | [Suyin-0.1.0-windows-x64.zip](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-windows-x64.zip) | Windows x64，解壓縮后執行 素印.exe。 |
 
 > [!IMPORTANT]
@@ -63,7 +65,7 @@ _在 800 × 480 的樣張上設置平鋪文字，右側畫布顯示匯出效果�
 
 ### 3. 匯出副本
 
-調整透明度和角度，按一下“下載加浮水印圖片”。打開產生的 PNG，檢查文字和影像尺寸。
+調整透明度和角度，按一下“下載加浮水印圖片”。開啟產生的 PNG，檢查文字和影像尺寸。
 
 <a id="build"></a>
 

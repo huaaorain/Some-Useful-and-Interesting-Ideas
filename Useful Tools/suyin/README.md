@@ -2,15 +2,15 @@
 
 <h1 align="center">素印 · Suyin</h1>
 
-<p align="center">为签名或图片添加用途说明，在本机预览并导出 PNG。</p>
+<p align="center">在交出签名样张或图片副本之前，给它加上一行用途说明，或让水印铺满整张图片。</p>
 
 ![Version](https://img.shields.io/badge/version-0.1.0-276155) ![Platform](https://img.shields.io/badge/platform-Browser%20%7C%20Windows%20x64-394857)
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a></p>
 
 [下载](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/tag/suyin-v0.1.0) · [功能](#features) · [预览](#preview) · [快速开始](#quick-start) · [版本](#all-releases) · [反馈](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/issues)
 
-[Useful Tools](../README.md) · [合集首页](../../README.md)
+[Useful Tools](../README.md) · [合集首页](../../README.md) · [GitHub 源码目录](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/tree/main/Useful%20Tools/suyin)
 
 > [!TIP]
 > 适合需要在发送签名或图片前，给副本标注用途的人。
@@ -30,18 +30,20 @@
 
 ## ✨ 主要功能
 
-| 设置 | 效果 |
+| 操作 | 效果 |
 | --- | --- |
-| 排&#8239;布 | 选择单条或平铺文字，预览跟随更新。 |
-| 样&#8239;式 | 设置文字颜色、字号、透明度、倾斜角度和位置。 |
+| 导&#8239;入 | 拖入图片或点击选择文件，核对缩略图、文件名和像素尺寸。 |
+| 排&#8239;布 | 选择单条文字并调整位置，或选择平铺，让用途说明重复覆盖画面。 |
+| 样&#8239;式&#8239;与&#8239;重&#8239;置 | 改变字号、颜色、透明度和倾斜角度，预览满意后下载。重置按钮可一次恢复默认文字和样式。 |
+| 导&#8239;出 | 预览会随窗口缩放，导出按原图像素尺寸生成 PNG，原文件可保留。 |
 
 <a id="preview"></a>
 
 ## 🖼️ 界面预览
 
-![样张上的平铺文字水印](media/editor.png)
+<p align="center"><a href="media/editor.png"><img src="media/editor.png" width="800" alt="在素印浏览器版中预览平铺水印；左侧调整样式，右侧查看效果。"></a><br><em>在素印浏览器版中预览平铺水印；左侧调整样式，右侧查看效果。</em></p>
 
-_在 800 × 480 的样张上设置平铺文字，右侧画布显示导出效果。_
+<p align="center"><a href="media/tiled-export.png"><img src="media/tiled-export.png" width="800" alt="从浏览器版实际导出的 800 × 480 PNG，斜排水印已写入图片。"></a><br><em>从浏览器版实际导出的 800 × 480 PNG，斜排水印已写入图片。</em></p>
 
 <a id="quick-start"></a>
 

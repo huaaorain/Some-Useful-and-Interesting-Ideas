@@ -1,12 +1,21 @@
 # 📚 Local GitHub Library
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a></p>
 
-[Useful Tools](../README.en.md) · [Collection home](../../README.en.md)
+[Useful Tools](../README.en.md) · [Collection home](../../README.en.md) · [GitHub repository](https://github.com/huaaorain/local-github-library)
 
-Discover repositories on Windows and keep favorites and research notes on your own machine.
+Find GitHub repositories by topic on Windows, compare Star growth and keep the projects worth revisiting in a local library.
 
-<p><img src="../../docs/previews/local-github-library.svg" width="720" alt="Workflow diagram · Search for repositories by topic, save a project and record why you selected it."><br><em>Workflow diagram · A topic search produces a list of repositories to save to local favorites.</em></p>
+<p align="center"><a href="../../docs/previews/main-workflow.png"><img src="../../docs/previews/main-workflow.png" width="800" alt="The upstream screenshot shows a topic query, its repository matches and the selected project’s description in one workspace."></a><br><em>The upstream screenshot shows a topic query, its repository matches and the selected project’s description in one workspace.</em></p>
+
+## Key features
+
+- **Discovery** Match GitHub Topics first, then use names and descriptions to fill out the results. Sort by relevance or Stars and export a TXT report.
+- **Rankings** Compare a topic using local snapshots, or browse site-wide growth over a day, week, month, two months, six months or year, alongside the all-time Star ranking.
+- **Personal library** Create folders, save projects in batches, reorder them and export timestamped comments. Illustrated notes autosave and encrypted notes require a password to open.
+- **Migration and options** Move reports, queries, favorites and snapshots in a `.ghconfig` file. Sign in to search private repositories you can access, or connect a local language model for Chinese summaries and translations.
+
+<p align="center"><a href="../../docs/previews/notes-workbench.png"><img src="../../docs/previews/notes-workbench.png" width="800" alt="The notes workspace keeps the folder tree visible alongside the note being edited."></a><br><em>The notes workspace keeps the folder tree visible alongside the note being edited.</em></p>
 
 ## Getting started
 
@@ -17,6 +26,6 @@ Discover repositories on Windows and keep favorites and research notes on your o
 
 [LocalGithubLibrary-0.4.1-win-x64.zip](https://github.com/huaaorain/local-github-library/releases/download/v0.4.1/LocalGithubLibrary-0.4.1-win-x64.zip)
 
-[Upstream guide](https://github.com/huaaorain/local-github-library/blob/main/README.en.md) · [Release history](https://github.com/huaaorain/local-github-library/releases)
+[Upstream guide](https://github.com/huaaorain/local-github-library/blob/main/README.en.md) · [Release history](https://github.com/huaaorain/local-github-library/releases) · [Upstream gallery](https://github.com/huaaorain/local-github-library/tree/v0.4.1/docs/assets)
 
 Use and distribution are governed by the upstream project’s own terms.

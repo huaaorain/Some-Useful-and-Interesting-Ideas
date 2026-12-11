@@ -2,9 +2,9 @@
 
 <p align="center">Browse Codex skills, desktop and browser utilities, and game mods by huaaorain.</p>
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a></p>
 
-[Useful Skills](#skills) · [Useful Tools](#tools) · [Interesting Things](#things)
+<p align="center"><a href="#skills">Useful Skills</a> · <a href="#tools">Useful Tools</a> · <a href="#things">Interesting Things</a></p>
 
 <a id="skills"></a>
 
@@ -12,23 +12,25 @@
 
 ### 📦 A Skill: Github Project Release
 
-Prepare a project for a GitHub release, from the source commit to the files readers download.
+Publish a local project to GitHub with its source, release packages, illustrated README and release notes.
 
-- ✅ Generate an asset inventory and SHA-256 checksums so readers can verify their downloads.
+- ✅ On a first release, source goes into Git and packages go on the versioned Release. Readers can find downloads from the Simplified Chinese, Traditional Chinese and English READMEs.
+- ✅ Each asset gets a description, size and SHA-256 checksum. An interrupted upload can resume from the draft.
 
-<p><img src="docs/previews/a-skill-github-project-release.svg" width="720" alt="Workflow diagram · Generate an asset inventory and SHA-256 checksums so readers can verify their downloads."><br><em>Workflow diagram · The package and manifest trace back to the same source commit.</em></p>
+<p align="center"><a href="docs/previews/release-flow.svg"><img src="docs/previews/release-flow.svg" width="800" alt="The upstream workflow diagram follows a release through build, documentation, preflight, draft and download catalog."></a><br><em>The upstream workflow diagram follows a release through build, documentation, preflight, draft and download catalog.</em></p>
 
-[a-skill-github-project-release.zip](https://github.com/huaaorain/a-skill-github-project-release/releases/download/v0.2.1/a-skill-github-project-release.zip) · [Setup and versions](Useful%20Skills/a-skill-github-project-release/README.en.md) · [Useful Skills](Useful%20Skills/README.en.md)
+[GitHub repository](https://github.com/huaaorain/a-skill-github-project-release) · [a-skill-github-project-release.zip](https://github.com/huaaorain/a-skill-github-project-release/releases/download/v0.2.1/a-skill-github-project-release.zip) · [Setup and versions](Useful%20Skills/a-skill-github-project-release/README.en.md) · [Useful Skills](Useful%20Skills/README.en.md)
 
 ### 📝 A Skill: Report Writer
 
-Turn source materials into a Chinese management report with explicit measures and responsibilities.
+Turn meeting notes, operating records and progress updates into a Chinese management report, or use the skill to restructure and review an existing draft.
 
-- ✅ Map each task to its deliverable, owner and acceptance date, and flag figures that lack a source.
+- ✅ Choose a structure for a strategy or implementation plan, annual review, work priorities or decision brief.
+- ✅ Distinguish verified results from missing evidence, then identify who owns the next deliverable and when it will be reviewed.
 
-<p><img src="docs/previews/a-skill-report-writer.svg" width="720" alt="Workflow diagram · Map each task to its deliverable, owner and acceptance date, and flag figures that lack a source."><br><em>Workflow diagram · Source notes pass through evidence review before they become a decision report.</em></p>
+<p align="center"><a href="docs/previews/report-writing-example.png"><img src="docs/previews/report-writing-example.png" width="800" alt="Fictional brief excerpt. Three of five pilot sites have passed acceptance. The pilot lead owes the two outstanding records before the next review."></a><br><em>Fictional brief excerpt. Three of five pilot sites have passed acceptance. The pilot lead owes the two outstanding records before the next review.</em></p>
 
-[Download requires upstream access](https://github.com/huaaorain/a-skill-report-writer/releases/download/v0.2.0/Report-Writer-skill-v0.2.0.zip) · [Setup and versions](Useful%20Skills/a-skill-report-writer/README.en.md) · [Useful Skills](Useful%20Skills/README.en.md)
+[Private GitHub repository](https://github.com/huaaorain/a-skill-report-writer) · [Download requires upstream access](https://github.com/huaaorain/a-skill-report-writer/releases/download/v0.2.0/Report-Writer-skill-v0.2.0.zip) · [Setup and versions](Useful%20Skills/a-skill-report-writer/README.en.md) · [Useful Skills](Useful%20Skills/README.en.md)
 
 <a id="tools"></a>
 
@@ -36,33 +38,36 @@ Turn source materials into a Chinese management report with explicit measures an
 
 ### 📚 Local GitHub Library
 
-Discover repositories on Windows and keep favorites and research notes on your own machine.
+Find GitHub repositories by topic on Windows, compare Star growth and keep the projects worth revisiting in a local library.
 
-- ✅ Search for repositories by topic, save a project and record why you selected it.
+- ✅ Topic search tolerates small English spelling errors. Take two snapshots of the same topic at least seven days apart to rank repositories by Stars gained.
+- ✅ Save repositories with a note about why you picked them. Markdown notes support embedded images and optional password encryption for both text and pictures.
 
-<p><img src="docs/previews/local-github-library.svg" width="720" alt="Workflow diagram · Search for repositories by topic, save a project and record why you selected it."><br><em>Workflow diagram · A topic search produces a list of repositories to save to local favorites.</em></p>
+<p align="center"><a href="docs/previews/main-workflow.png"><img src="docs/previews/main-workflow.png" width="800" alt="The upstream screenshot shows a topic query, its repository matches and the selected project’s description in one workspace."></a><br><em>The upstream screenshot shows a topic query, its repository matches and the selected project’s description in one workspace.</em></p>
 
-[LocalGithubLibrary-0.4.1-win-x64.zip](https://github.com/huaaorain/local-github-library/releases/download/v0.4.1/LocalGithubLibrary-0.4.1-win-x64.zip) · [Setup and versions](Useful%20Tools/local-github-library/README.en.md) · [Useful Tools](Useful%20Tools/README.en.md)
+[GitHub repository](https://github.com/huaaorain/local-github-library) · [LocalGithubLibrary-0.4.1-win-x64.zip](https://github.com/huaaorain/local-github-library/releases/download/v0.4.1/LocalGithubLibrary-0.4.1-win-x64.zip) · [Setup and versions](Useful%20Tools/local-github-library/README.en.md) · [Useful Tools](Useful%20Tools/README.en.md)
 
 ### 📖 Vitrite
 
-Read a TXT file in a Windows desktop window with adjustable opacity.
+Adjust the foreground window’s opacity or keep it on top with a Windows shortcut. Vitrite also includes a TXT reader and a portable bookshelf.
 
-- ✅ Open a local text, adjust its font size and opacity, and manage titles on the bookshelf.
+- ✅ The reader wraps text to the window width, shows word count and progress, and opens UTF-8, UTF-16 and legacy text files.
+- ✅ Drop TXT files onto the bookshelf, filter by author or favorite status, then export the executable, books and library settings together as a portable ZIP.
 
-<p><img src="docs/previews/Vitrite.svg" width="720" alt="Workflow diagram · Open a local text, adjust its font size and opacity, and manage titles on the bookshelf."><br><em>Workflow diagram · A TXT file opens in a reading window with adjustable type and opacity.</em></p>
+<p align="center"><a href="docs/previews/vitrite-reader.png"><img src="docs/previews/vitrite-reader.png" width="800" alt="The Windows x64 v0.3.1 reader showing a fictional short story. The toolbar controls font size, background and opacity above the wrapped text."></a><br><em>The Windows x64 v0.3.1 reader showing a fictional short story. The toolbar controls font size, background and opacity above the wrapped text.</em></p>
 
-[Vitrite-0.3.1-x64.exe](https://github.com/huaaorain/Vitrite/releases/download/v0.3.1/Vitrite-0.3.1-x64.exe) · [Setup and versions](Useful%20Tools/Vitrite/README.en.md) · [Useful Tools](Useful%20Tools/README.en.md)
+[GitHub repository](https://github.com/huaaorain/Vitrite) · [Vitrite-0.3.1-x64.exe](https://github.com/huaaorain/Vitrite/releases/download/v0.3.1/Vitrite-0.3.1-x64.exe) · [Setup and versions](Useful%20Tools/Vitrite/README.en.md) · [Useful Tools](Useful%20Tools/README.en.md)
 
 ### 🖋️ 素印
 
-Add a purpose or attribution watermark to an image, preview it locally and export a PNG.
+Add a single purpose label to a signature sample or cover a shared image with a repeating watermark.
 
-- ✅ Choose a single or tiled watermark and export a PNG with the original pixel dimensions.
+- ✅ Drop in an image and change the wording, color, size, opacity, angle and position while watching the preview update.
+- ✅ Open the browser edition offline or use the Windows x64 portable app. Both export a new PNG locally at the original pixel dimensions.
 
-<p><img src="Useful%20Tools/suyin/media/editor.png" width="720" alt="The editor shows a tiled watermark over an 800 × 480 sample."><br><em>The editor shows a tiled watermark over an 800 × 480 sample.</em></p>
+<p align="center"><a href="Useful%20Tools/suyin/media/editor.png"><img src="Useful%20Tools/suyin/media/editor.png" width="800" alt="The browser editor previews a tiled watermark with the controls on the left and the result on the right."></a><br><em>The browser editor previews a tiled watermark with the controls on the left and the result on the right.</em></p>
 
-[Browser ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-browser.zip) · [Windows x64 ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-windows-x64.zip) · [Setup and versions](Useful%20Tools/suyin/README.en.md) · [Useful Tools](Useful%20Tools/README.en.md)
+[Source on GitHub](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/tree/main/Useful%20Tools/suyin) · [Browser ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-browser.zip) · [Windows x64 ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-windows-x64.zip) · [Setup and versions](Useful%20Tools/suyin/README.en.md) · [Useful Tools](Useful%20Tools/README.en.md)
 
 <a id="things"></a>
 
@@ -70,13 +75,14 @@ Add a purpose or attribution watermark to an image, preview it locally and expor
 
 ### 🧟 Lobotomy Abnormality Mods
 
-Add fan-made abnormalities to Lobotomy Corporation on Windows, starting with T-01-505, We are coming.
+A Lobotomy Corporation mod collection with two ways to change a run. Pick an abnormality during extraction, or add the WAW-class T-01-505 “We Are Coming” to your facility.
 
-- ✅ T-01-505 ships with zombie animations, a dossier, localized text and its own E.G.O equipment.
+- ✅ T-01-505 cycles through zombie forms including Basic, Conehead, Buckethead and Football. Instinct work raises its counter. At zero, fog can infect staff and trigger a breach.
+- ✅ The separately released Abnormality Picker searches eligible base-game and modded entries, previews their dossiers and lets you replace a containment unit’s occupant.
 
-<p><img src="docs/previews/lobotomy-abnormality-mods.svg" width="720" alt="Workflow diagram · T-01-505 ships with zombie animations, a dossier, localized text and its own E.G.O equipment."><br><em>Workflow diagram · Installing the PVZZombie folder lets BaseMod load T-01-505 and its E.G.O resources.</em></p>
+<p align="center"><a href="docs/previews/t-01-505-forms.png"><img src="docs/previews/t-01-505-forms.png" width="800" alt="Four forms from the upstream gallery, left to right: Basic, Conehead, Buckethead and Football."></a><br><em>Four forms from the upstream gallery, left to right: Basic, Conehead, Buckethead and Football.</em></p>
 
-[PVZZombie-0.1.0.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/T-01-505-v0.1.0/PVZZombie-0.1.0.zip) · [Setup and versions](Interesting%20Things/lobotomy-abnormality-mods/README.en.md) · [Interesting Things](Interesting%20Things/README.en.md)
+[GitHub repository](https://github.com/huaaorain/lobotomy-abnormality-mods) · [PVZZombie-0.1.0.zip](https://github.com/huaaorain/lobotomy-abnormality-mods/releases/download/T-01-505-v0.1.0/PVZZombie-0.1.0.zip) · [Setup and versions](Interesting%20Things/lobotomy-abnormality-mods/README.en.md) · [Interesting Things](Interesting%20Things/README.en.md)
 
 ## 📄 License
 
