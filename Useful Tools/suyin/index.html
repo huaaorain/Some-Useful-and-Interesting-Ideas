@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f4f0" />
+    <title>素印 · 签名水印工具</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="素印首页">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M7 23.5 22.7 7.8a3.2 3.2 0 0 1 4.5 4.5L11.5 28H4v-7.5l3-3"/><path d="m19.6 10.9 4.5 4.5M4 28l7.5-4.5"/></svg></span>
+          <span class="brand-name">素印<span class="brand-dot">.</span></span>
+        </a>
+        <div class="topbar-center"><span class="privacy-dot"></span>所有图片仅在本地处理</div>
+        <button class="help-button" id="help-button" type="button" aria-label="使用说明">使用说明 <span aria-hidden="true">↗</span></button>
+      </header>
+
+      <main class="workspace">
+        <section class="intro">
+          <div class="eyebrow"><span></span> SIGNATURE WATERMARK STUDIO</div>
+          <h1>让每一份签名，<span>都有出处。</span></h1>
+          <p>为电子签名添加专属文字水印。简单几步，保护你的数字签名。</p>
+        </section>
+
+        <section class="editor" aria-label="水印编辑器">
+          <aside class="controls">
+            <div class="panel-heading"><div><span class="step-index">01</span><h2>导入图片</h2></div><span class="section-caption">IMAGE</span></div>
+            <label class="upload-zone" id="upload-zone" for="file-input">
+              <input id="file-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif" />
+              <span class="upload-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></span>
+              <span class="upload-title">点击选择图片</span>
+              <span class="upload-hint">或将图片拖放到这里</span>
+              <span class="upload-formats">PNG · JPG · WEBP</span>
+            </label>
+            <div class="file-summary" id="file-summary" hidden><span class="file-thumb" id="file-thumb"></span><span class="file-info"><strong id="file-name"></strong><small id="file-dimensions"></small></span><button class="remove-file" id="remove-file" type="button" aria-label="移除图片">×</button></div>
+
+            <div class="panel-divider"></div>
+            <div class="panel-heading"><div><span class="step-index">02</span><h2>设置水印</h2></div><span class="section-caption">WATERMARK</span></div>
+            <label class="field-label" for="watermark-text">水印文字</label>
+            <input class="text-input" id="watermark-text" type="text" maxlength="80" value="仅供身份验证使用" placeholder="输入你的水印文字" />
+            <div class="character-count"><span id="character-count">9</span> / 80</div>
+
+            <div class="field-row">
+              <div class="field-group"><label class="field-label" for="font-size">文字大小</label><div class="slider-row"><input id="font-size" type="range" min="12" max="80" value="28" /><output id="font-size-value">28 px</output></div></div>
+            </div>
+            <div class="field-row">
+              <div class="field-group"><label class="field-label" for="opacity">不透明度</label><div class="slider-row"><input id="opacity" type="range" min="5" max="80" value="24" /><output id="opacity-value">24%</output></div></div>
+            </div>
+            <div class="field-row two-columns">
+              <div class="field-group"><label class="field-label" for="color">文字颜色</label><label class="color-picker"><input id="color" type="color" value="#253345" /><span id="color-value">#253345</span><span class="chevron">⌄</span></label></div>
+              <div class="field-group"><label class="field-label" for="rotation">倾斜角度</label><div class="slider-row"><input id="rotation" type="range" min="-180" max="180" value="-20" /><output id="rotation-value">-20°</output></div></div>
+            </div>
+
+            <div class="field-row two-columns position-controls">
+              <div class="field-group"><label class="field-label" for="position-x">左右位置</label><div class="slider-row"><input id="position-x" type="range" min="30" max="70" value="50" /><output id="position-x-value">居中</output></div></div>
+              <div class="field-group"><label class="field-label" for="position-y">上下位置</label><div class="slider-row"><input id="position-y" type="range" min="30" max="70" value="50" /><output id="position-y-value">居中</output></div></div>
+            </div>
+
+            <div class="field-group placement-group"><span class="field-label">水印排布</span><div class="segmented" role="group" aria-label="水印排布"><button type="button" class="segment active" data-mode="tile"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 4h5M12 4h5M3 10h5m4 0h5M3 16h5m4 0h5"/></svg>平铺</button><button type="button" class="segment" data-mode="single"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M10 5v10"/></svg>单条</button></div></div>
+            <div class="panel-divider bottom-divider"></div>
+            <button class="download-button" id="download-button" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 16v4h16v-4"/></svg><span>下载加水印图片</span><span class="button-format">PNG</span></button>
+            <p class="download-note">导出后将保留原图尺寸与清晰度</p>
+          </aside>
+
+          <section class="preview-panel" aria-label="图片预览">
+            <div class="preview-toolbar"><div class="preview-label"><span class="live-dot"></span>实时预览</div><div class="preview-actions"><span class="dimension-label" id="preview-dimensions">等待导入图片</span><button class="icon-button" id="reset-button" type="button" aria-label="重置水印设置" title="重置水印设置"><svg viewBox="0 0 20 20"><path d="M4 5v4h4M4.8 8a6 6 0 1 1-.2 4"/></svg></button></div></div>
+            <div class="preview-stage" id="preview-stage"><div class="empty-state" id="empty-state"><div class="empty-illustration"><svg viewBox="0 0 140 120" aria-hidden="true"><rect x="25" y="20" width="90" height="76" rx="7"/><path d="m31 83 24-26 17 17 12-13 25 25"/><circle cx="91" cy="42" r="9"/><path d="M48 104h44"/><path d="M70 9v15m-8-8h16"/></svg></div><strong>预览将在这里呈现</strong><span>上传一张签名图片，开始添加水印</span></div><div class="canvas-wrap" id="canvas-wrap" hidden><canvas id="preview-canvas" aria-label="添加文字水印后的图片预览"></canvas></div></div>
+            <div class="preview-footer"><div class="preview-tip"><span class="tip-icon">i</span><span>建议选择透明背景 PNG，水印效果更清晰</span></div><span class="preview-scale" id="preview-scale">—</span></div>
+          </section>
+        </section>
+        <footer class="page-footer"><span>素印 <span class="footer-separator">/</span> 为数字签名多一份安心</span><span>无需上传 · 本地处理 · 即时导出</span></footer>
+      </main>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

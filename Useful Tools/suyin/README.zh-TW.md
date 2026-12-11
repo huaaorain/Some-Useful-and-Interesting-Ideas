@@ -1,0 +1,97 @@
+![素印 · Suyin](media/banner.svg)
+
+<h1 align="center">素印 · Suyin</h1>
+
+<p align="center">為簽名或圖片添加用途說明，在本機預覽并匯出 PNG。</p>
+
+![Version](https://img.shields.io/badge/version-0.1.0-276155) ![Platform](https://img.shields.io/badge/platform-Browser%20%7C%20Windows%20x64-394857)
+
+[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+
+[下載](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/tag/suyin-v0.1.0) · [功能](#features) · [預覽](#preview) · [快速開始](#quick-start) · [版本](#all-releases) · [反饋](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/issues)
+
+[Useful Tools](../README.zh-TW.md) · [合集首頁](../../README.zh-TW.md)
+
+> [!TIP]
+> 適合需要在發送簽名或圖片前，給副本標注用途的人。
+
+<a id="problems"></a>
+
+## 💡 使用場景
+
+怎樣給圖片加上“僅供預覽”，同時保留原圖尺寸和檔案？
+
+## ✅ 匯出效果
+
+- ✅ 可選單條或平鋪文字，匯出的 PNG 保留原影像素尺寸。
+- ✅ 瀏覽器版直接從磁碟打開，編輯和匯出都在本機完成。
+
+<a id="features"></a>
+
+## ✨ 主要功能
+
+| 設置 | 效果 |
+| --- | --- |
+| 排&#8239;布 | 選擇單條或平鋪文字，預覽跟隨更新。 |
+| 樣&#8239;式 | 設置文字顏色、字號、透明度、傾斜角度和位置。 |
+
+<a id="preview"></a>
+
+## 🖼️ 界面預覽
+
+![樣張上的平鋪文字浮水印](media/editor.png)
+
+_在 800 × 480 的樣張上設置平鋪文字，右側畫布顯示匯出效果。_
+
+<a id="quick-start"></a>
+
+## 🚀 快速開始
+
+### 1. 選一個版本
+
+| 下載 | 適用環境 |
+| --- | --- |
+| [Suyin-0.1.0-browser.zip](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-browser.zip) | 現代瀏覽器，解壓縮后打開 index.html。 |
+| [Suyin-0.1.0-windows-x64.zip](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-windows-x64.zip) | Windows x64，解壓縮后執行 素印.exe。 |
+
+> [!IMPORTANT]
+> 瀏覽器版請解壓縮整個 ZIP，使 index.html、app.js 和 style.css 保持在同一目錄。
+
+### 2. 設置浮水印
+
+匯入圖片后，在“浮水印文字”中輸入用途，例如“僅供樣張預覽”。
+
+### 3. 匯出副本
+
+調整透明度和角度，按一下“下載加浮水印圖片”。打開產生的 PNG，檢查文字和影像尺寸。
+
+<a id="build"></a>
+
+## 🔧 從原始碼建置
+
+在本目錄安裝 Node.js 后執行以下命令，可攜程式產生在 release/。
+
+```sh
+npm ci
+npm run dist:win
+```
+
+<a id="all-releases"></a>
+
+## 📦 全部版本
+
+<!-- release-catalog:start -->
+首次公開版本準備中。
+<!-- release-catalog:end -->
+
+<a id="license"></a>
+
+## 📄 授權條款
+
+素印允許非商業用途。Windows 包內附 Electron 與 Chromium 的第三方許可。 [PolyForm Noncommercial 1.0.0](../../LICENSE)
+
+<a id="star-history"></a>
+
+## 📈 Star History
+
+<a href="https://www.star-history.com/huaaorain/Some-Useful-and-Interesting-Ideas#history"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=huaaorain/Some-Useful-and-Interesting-Ideas&amp;type=Date&amp;theme=dark"><img alt="Star History" src="https://api.star-history.com/chart?repos=huaaorain/Some-Useful-and-Interesting-Ideas&amp;type=Date"></picture></a>

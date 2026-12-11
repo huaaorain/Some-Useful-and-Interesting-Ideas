@@ -1,0 +1,43 @@
+{
+  "name": "suyin-watermark",
+  "version": "0.1.0",
+  "description": "本地签名图片文字水印工具",
+  "main": "main.cjs",
+  "author": "huaaorain",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "io.github.huaaorain.suyin",
+    "productName": "素印",
+    "asar": true,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "main.cjs",
+      "package.json",
+      "LICENSE"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    }
+  }
+}

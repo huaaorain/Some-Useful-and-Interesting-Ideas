@@ -1,0 +1,86 @@
+{
+  "repository": "huaaorain/Some-Useful-and-Interesting-Ideas",
+  "home": {
+    "zh-CN": "README.md",
+    "zh-TW": "README.zh-TW.md",
+    "en": "README.en.md"
+  },
+  "categories": {
+    "skills": "Useful Skills/{page}",
+    "tools": "Useful Tools/{page}",
+    "things": "Interesting Things/{page}"
+  },
+  "members": {
+    "a-skill-github-project-release": {
+      "category": "skills",
+      "tag": "v0.2.1",
+      "assets": [
+        "a-skill-github-project-release.zip"
+      ],
+      "repository": "huaaorain/a-skill-github-project-release",
+      "details": {
+        "zh-CN": "Useful Skills/a-skill-github-project-release/README.md",
+        "zh-TW": "Useful Skills/a-skill-github-project-release/README.zh-TW.md",
+        "en": "Useful Skills/a-skill-github-project-release/README.en.md"
+      }
+    },
+    "a-skill-report-writer": {
+      "category": "skills",
+      "tag": null,
+      "assets": [],
+      "repository": "huaaorain/a-skill-report-writer",
+      "details": {
+        "zh-CN": "Useful Skills/a-skill-report-writer/README.md",
+        "zh-TW": "Useful Skills/a-skill-report-writer/README.zh-TW.md",
+        "en": "Useful Skills/a-skill-report-writer/README.en.md"
+      },
+      "access": "private"
+    },
+    "local-github-library": {
+      "category": "tools",
+      "tag": "v0.4.1",
+      "assets": [
+        "LocalGithubLibrary-0.4.1-win-x64.zip"
+      ],
+      "repository": "huaaorain/local-github-library",
+      "details": {
+        "zh-CN": "Useful Tools/local-github-library/README.md",
+        "zh-TW": "Useful Tools/local-github-library/README.zh-TW.md",
+        "en": "Useful Tools/local-github-library/README.en.md"
+      }
+    },
+    "Vitrite": {
+      "category": "tools",
+      "tag": "v0.3.1",
+      "assets": [
+        "Vitrite-0.3.1-x64.exe"
+      ],
+      "repository": "huaaorain/Vitrite",
+      "details": {
+        "zh-CN": "Useful Tools/Vitrite/README.md",
+        "zh-TW": "Useful Tools/Vitrite/README.zh-TW.md",
+        "en": "Useful Tools/Vitrite/README.en.md"
+      }
+    },
+    "suyin": {
+      "category": "tools",
+      "tag": null,
+      "assets": [],
+      "spec": ".github/member-releases/suyin.json"
+    },
+    "lobotomy-abnormality-mods": {
+      "category": "things",
+      "tag": "T-01-505-v0.1.0",
+      "assets": [
+        "PVZZombie-0.1.0.zip"
+      ],
+      "repository": "huaaorain/lobotomy-abnormality-mods",
+      "details": {
+        "zh-CN": "Interesting Things/lobotomy-abnormality-mods/README.md",
+        "zh-TW": "Interesting Things/lobotomy-abnormality-mods/README.zh-TW.md",
+        "en": "Interesting Things/lobotomy-abnormality-mods/README.en.md"
+      },
+      "tag_prefix": "T-01-505-v"
+    }
+  }
+}

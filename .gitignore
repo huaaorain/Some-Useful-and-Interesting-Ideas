@@ -1,0 +1,8 @@
+release-build/
+node_modules/
+release/
+*.exe
+*.zip
+.env*
+*.pem
+*.key

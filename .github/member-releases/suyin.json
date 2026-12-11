@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "素印",
+    "description": "Local image watermark editor for browsers and Windows x64",
+    "repository": "huaaorain/Some-Useful-and-Interesting-Ideas",
+    "homepage": "",
+    "topics": [],
+    "visibility": "public"
+  },
+  "release": {
+    "tag_prefix": "suyin-v",
+    "initial_version": "0.1.0",
+    "draft": true,
+    "prerelease": false
+  },
+  "artifact_policy": "release-only",
+  "languages": [
+    "zh-CN",
+    "zh-TW",
+    "en"
+  ],
+  "release_notes": {
+    "layout": "accordion",
+    "open_locale": "zh-CN",
+    "locales": [
+      {
+        "id": "zh-CN",
+        "label": "简体中文",
+        "path_template": "Useful Tools/suyin/notes/{tag}.zh-CN.md"
+      },
+      {
+        "id": "zh-TW",
+        "label": "繁體中文",
+        "path_template": "Useful Tools/suyin/notes/{tag}.zh-TW.md"
+      },
+      {
+        "id": "en",
+        "label": "English",
+        "path_template": "Useful Tools/suyin/notes/{tag}.en.md"
+      }
+    ]
+  },
+  "version_surfaces": [
+    {
+      "path": "Useful Tools/suyin/README.md",
+      "pattern": "badge/version-(?P<version>\\d+\\.\\d+\\.\\d+)"
+    },
+    {
+      "path": "Useful Tools/suyin/README.zh-TW.md",
+      "pattern": "badge/version-(?P<version>\\d+\\.\\d+\\.\\d+)"
+    },
+    {
+      "path": "Useful Tools/suyin/README.en.md",
+      "pattern": "badge/version-(?P<version>\\d+\\.\\d+\\.\\d+)"
+    },
+    {
+      "path": "Useful Tools/suyin/package.json",
+      "pattern": "\"version\": \"(?P<version>[^\"]+)\""
+    }
+  ],
+  "readme": {
+    "path": "Useful Tools/suyin/README.md",
+    "locales": [
+      {
+        "id": "zh-CN",
+        "label": "简体中文",
+        "path": "Useful Tools/suyin/README.md"
+      },
+      {
+        "id": "zh-TW",
+        "label": "繁體中文",
+        "path": "Useful Tools/suyin/README.zh-TW.md"
+      },
+      {
+        "id": "en",
+        "label": "English",
+        "path": "Useful Tools/suyin/README.en.md"
+      }
+    ],
+    "showcase": {
+      "optional_features": {},
+      "setup_pitfalls": true,
+      "extra_sections": [
+        "build"
+      ]
+    },
+    "catalog_start": "<!-- release-catalog:start -->",
+    "catalog_end": "<!-- release-catalog:end -->"
+  },
+  "screenshots": [
+    {
+      "path": "Useful Tools/suyin/media/editor.png",
+      "description": "An 800 × 480 sample with a tiled watermark in the local editor."
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "release-build/suyin-v0.1.0/Suyin-0.1.0-browser.zip",
+      "download_name": "Suyin-0.1.0-browser.zip",
+      "role": "browser",
+      "description": "Offline browser edition",
+      "required": true,
+      "localized_descriptions": {
+        "zh-CN": "在浏览器中离线打开的编辑器",
+        "zh-TW": "可在瀏覽器離線開啟的編輯器",
+        "en": "Offline browser edition"
+      },
+      "members": {
+        "LICENSE": {
+          "zh-CN": "素印许可证",
+          "zh-TW": "素印授權條款",
+          "en": "Suyin license"
+        },
+        "index.html": {
+          "zh-CN": "浏览器入口",
+          "zh-TW": "瀏覽器入口",
+          "en": "Browser entry point"
+        },
+        "app.js": {
+          "zh-CN": "图片渲染与导出",
+          "zh-TW": "圖片繪製與匯出",
+          "en": "Image rendering and PNG export"
+        },
+        "style.css": {
+          "zh-CN": "编辑器样式",
+          "zh-TW": "編輯器樣式",
+          "en": "Editor stylesheet"
+        }
+      }
+    },
+    {
+      "path": "release-build/suyin-v0.1.0/Suyin-0.1.0-windows-x64.zip",
+      "download_name": "Suyin-0.1.0-windows-x64.zip",
+      "role": "windows-x64",
+      "description": "Windows x64 application and notices",
+      "required": true,
+      "localized_descriptions": {
+        "zh-CN": "Windows x64 便携程序及许可",
+        "zh-TW": "Windows x64 可攜程式與授權條款",
+        "en": "Windows x64 application and notices"
+      },
+      "members": {
+        "LICENSE": {
+          "zh-CN": "素印许可证",
+          "zh-TW": "素印授權條款",
+          "en": "Suyin license"
+        },
+        "素印.exe": {
+          "zh-CN": "Windows x64 便携程序",
+          "zh-TW": "Windows x64 可攜程式",
+          "en": "Windows x64 portable executable"
+        },
+        "LICENSE.electron.txt": {
+          "zh-CN": "运行时第三方许可",
+          "zh-TW": "執行環境第三方授權",
+          "en": "Third-party runtime notices"
+        },
+        "LICENSES.chromium.html": {
+          "zh-CN": "运行时第三方许可",
+          "zh-TW": "執行環境第三方授權",
+          "en": "Third-party runtime notices"
+        }
+      }
+    }
+  ],
+  "collection": {
+    "member": "suyin",
+    "directory": "Useful Tools/suyin",
+    "shared_paths": [
+      "LICENSE"
+    ]
+  },
+  "license": {
+    "spdx_id": "PolyForm-Noncommercial-1.0.0",
+    "path": "LICENSE"
+  }
+}
