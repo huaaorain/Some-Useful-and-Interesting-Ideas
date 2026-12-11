@@ -26,8 +26,10 @@
     },
     "a-skill-report-writer": {
       "category": "skills",
-      "tag": null,
-      "assets": [],
+      "tag": "v0.2.0",
+      "assets": [
+        "Report-Writer-skill-v0.2.0.zip"
+      ],
       "repository": "huaaorain/a-skill-report-writer",
       "details": {
         "zh-CN": "Useful Skills/a-skill-report-writer/README.md",
@@ -64,8 +66,11 @@
     },
     "suyin": {
       "category": "tools",
-      "tag": null,
-      "assets": [],
+      "tag": "suyin-v0.1.0",
+      "assets": [
+        "Suyin-0.1.0-browser.zip",
+        "Suyin-0.1.0-windows-x64.zip"
+      ],
       "spec": ".github/member-releases/suyin.json"
     },
     "lobotomy-abnormality-mods": {

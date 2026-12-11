@@ -81,7 +81,28 @@ npm run dist:win
 ## 📦 全部版本
 
 <!-- release-catalog:start -->
-首次公開版本準備中。
+最新版本: [素印 · Suyin 0.1.0](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/tag/suyin-v0.1.0)
+
+| 版本 | 發佈時間 | 發佈說明 |
+| --- | --- | --- |
+| `suyin-v0.1.0` | 2026-12-11 | [開啟](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/tag/suyin-v0.1.0) |
+
+<details>
+<summary><strong>全部版本下載</strong></summary>
+
+### 素印 · Suyin 0.1.0
+
+發佈說明: [開啟](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/tag/suyin-v0.1.0)
+
+- [FILE_MANIFEST.md](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/FILE_MANIFEST.md) — 1.1 KB
+- [release-manifest.json](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/release-manifest.json) — 4.0 KB
+- [SHA256SUMS.txt](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/SHA256SUMS.txt) — 184 B
+- [Suyin-0.1.0-browser.zip](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-browser.zip) — 10.4 KB
+- [Suyin-0.1.0-windows-x64.zip](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-windows-x64.zip) — 71.8 MB
+- [原始碼（zip）](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/archive/refs/tags/suyin-v0.1.0.zip)
+- [原始碼（tar.gz）](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/archive/refs/tags/suyin-v0.1.0.tar.gz)
+
+</details>
 <!-- release-catalog:end -->
 
 <a id="license"></a>

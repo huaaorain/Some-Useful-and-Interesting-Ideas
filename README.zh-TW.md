@@ -28,7 +28,7 @@
 
 <p><img src="docs/previews/a-skill-report-writer.svg" width="720" alt="流程圖 · 把專項任務對應到交付物、責任人和驗收節點，標出缺少依據的數字。"><br><em>流程圖 · 依序整理材料、核實事實、撰寫報告，供管理層決策。</em></p>
 
-原儲存庫授權使用者可下載 · [安裝與版本](Useful%20Skills/a-skill-report-writer/README.zh-TW.md) · [Useful Skills](Useful%20Skills/README.zh-TW.md)
+[原儲存庫授權使用者可下載](https://github.com/huaaorain/a-skill-report-writer/releases/download/v0.2.0/Report-Writer-skill-v0.2.0.zip) · [安裝與版本](Useful%20Skills/a-skill-report-writer/README.zh-TW.md) · [Useful Skills](Useful%20Skills/README.zh-TW.md)
 
 <a id="tools"></a>
 
@@ -62,7 +62,7 @@
 
 <p><img src="Useful%20Tools/suyin/media/editor.png" width="720" alt="編輯器中，800 × 480 的範例圖片已疊加平鋪浮水印。"><br><em>編輯器中，800 × 480 的範例圖片已疊加平鋪浮水印。</em></p>
 
-發佈準備中 · [安裝與版本](Useful%20Tools/suyin/README.zh-TW.md) · [Useful Tools](Useful%20Tools/README.zh-TW.md)
+[瀏覽器 ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-browser.zip) · [Windows x64 ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-windows-x64.zip) · [安裝與版本](Useful%20Tools/suyin/README.zh-TW.md) · [Useful Tools](Useful%20Tools/README.zh-TW.md)
 
 <a id="things"></a>
 

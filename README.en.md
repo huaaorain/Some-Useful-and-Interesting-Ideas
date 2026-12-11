@@ -28,7 +28,7 @@ Turn source materials into a Chinese management report with explicit measures an
 
 <p><img src="docs/previews/a-skill-report-writer.svg" width="720" alt="Workflow diagram · Map each task to its deliverable, owner and acceptance date, and flag figures that lack a source."><br><em>Workflow diagram · Source notes pass through evidence review before they become a decision report.</em></p>
 
-Download requires upstream access · [Setup and versions](Useful%20Skills/a-skill-report-writer/README.en.md) · [Useful Skills](Useful%20Skills/README.en.md)
+[Download requires upstream access](https://github.com/huaaorain/a-skill-report-writer/releases/download/v0.2.0/Report-Writer-skill-v0.2.0.zip) · [Setup and versions](Useful%20Skills/a-skill-report-writer/README.en.md) · [Useful Skills](Useful%20Skills/README.en.md)
 
 <a id="tools"></a>
 
@@ -62,7 +62,7 @@ Add a purpose or attribution watermark to an image, preview it locally and expor
 
 <p><img src="Useful%20Tools/suyin/media/editor.png" width="720" alt="The editor shows a tiled watermark over an 800 × 480 sample."><br><em>The editor shows a tiled watermark over an 800 × 480 sample.</em></p>
 
-Release in preparation · [Setup and versions](Useful%20Tools/suyin/README.en.md) · [Useful Tools](Useful%20Tools/README.en.md)
+[Browser ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-browser.zip) · [Windows x64 ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-windows-x64.zip) · [Setup and versions](Useful%20Tools/suyin/README.en.md) · [Useful Tools](Useful%20Tools/README.en.md)
 
 <a id="things"></a>
 

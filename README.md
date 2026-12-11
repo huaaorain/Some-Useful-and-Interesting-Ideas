@@ -28,7 +28,7 @@
 
 <p><img src="docs/previews/a-skill-report-writer.svg" width="720" alt="流程图 · 把专项任务对应到交付物、责任人和验收节点，标出缺少依据的数字。"><br><em>流程图 · 按材料、核实、起草的顺序，把管理问题写成决策报告。</em></p>
 
-原仓库授权用户可下载 · [安装与版本](Useful%20Skills/a-skill-report-writer/README.md) · [Useful Skills](Useful%20Skills/README.md)
+[原仓库授权用户可下载](https://github.com/huaaorain/a-skill-report-writer/releases/download/v0.2.0/Report-Writer-skill-v0.2.0.zip) · [安装与版本](Useful%20Skills/a-skill-report-writer/README.md) · [Useful Skills](Useful%20Skills/README.md)
 
 <a id="tools"></a>
 
@@ -62,7 +62,7 @@
 
 <p><img src="Useful%20Tools/suyin/media/editor.png" width="720" alt="编辑器中，800 × 480 的样张已叠加平铺水印。"><br><em>编辑器中，800 × 480 的样张已叠加平铺水印。</em></p>
 
-发布准备中 · [安装与版本](Useful%20Tools/suyin/README.md) · [Useful Tools](Useful%20Tools/README.md)
+[浏览器 ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-browser.zip) · [Windows x64 ZIP](https://github.com/huaaorain/Some-Useful-and-Interesting-Ideas/releases/download/suyin-v0.1.0/Suyin-0.1.0-windows-x64.zip) · [安装与版本](Useful%20Tools/suyin/README.md) · [Useful Tools](Useful%20Tools/README.md)
 
 <a id="things"></a>
 
